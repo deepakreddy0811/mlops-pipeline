@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+mlruns/
+models/*.joblib
+data/*.csv
+results.json
+drift_report.json
+.DS_Store
+mlflow.db

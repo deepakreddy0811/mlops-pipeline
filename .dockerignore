@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.git/
+mlruns/
+data/
+notebooks/
+.pytest_cache/
